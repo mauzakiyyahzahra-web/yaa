@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            padding: 20px;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1e293b;
+            padding: 15px 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+        .logo {
+            font-size: 1.2rem;
+        }
+        .status-badge {
+            display: inline-block;
+            background-color: #0284c7;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+        .main-container{
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .stats-grid {
+           display: grid;
+           grid-template-columns: auto auto auto;
+           gap: 20px;
+           margin-bottom: 30px;
+        }
+
+       .stat-card {
+           background-color: #1e293b;
+           padding: 20px;
+           border-radius: 12px;
+           border: 1px solid #334155;
+        }
+
+        .stat-card .label{
+           display: block;
+           color: #94a3b8;
+           font-size: 0.85rem;
+           margin-bottom: 8px;
+        }
+
+        .stat-card h2{
+            font-size: 1.8rem;
+             margin-bottom: 5px;
+        }
+
+         .trend {
+            font-size: 0.8rem;
+            font-weight: 600;
+        
+        }
+        .trend {
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .trend.up {
+            color: #4ade80;
+        }
+
+        .trend.neutral {
+            color: #facc15;
+        }
+
+        .pricing-flex{
+            display: grid;
+            grid-template-columns: auto auto;
+            gap: 20px;
+        }
+
+        .harga {
+            background-color: #1e293b;
+            padding: 30px;
+            border-radius: 16px;
+            border: 1px solid #334155;
+            display: flex;
+            flex-direction: column;
+        }
+        .harga.popular{
+            border-color: #38bdf8;
+            background-color: #0f172a;
+        }
+
+        .tag{
+            color: #38bdf8;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .price{
+            font-size: 2.2rem;
+            font-weight: bold;
+            margin: 15px 0px;
+        }
+
+        .price span{
+           font-size: 0.9rem;
+           color: #94a3b8;
+        }
+
+         .features{
+            list-style: none;
+        }
+        .tag{
+           color: #38bdf8;
+           font-size: 0.9rem;
+           font-weight: bold;
+        }
+
+        .price{
+           font-size: 2.2rem;
+           font-weight: bold;
+           margin: 15px 0px;
+        }
+
+        .price span{
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+
+        .features{
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .features li{
+            padding: 8px 0;
+            border-bottom: 1px solid #334155;
+        }
+        .features{
+           list-style: none;
+           margin-bottom: 25px;
+        }
+
+        .features li{
+           padding: 8px 0;
+           border-bottom: 1px solid #334155;
+           color: #cbd5e1;
+           font-size: 0.9rem;
+        }
+
+        .btn{
+           display: block;
+           width: 100%;
+           padding: 12px;
+           border: 1px solid #38bdf8;
+           background: transparent;
+           color: #38bdf8;
+           font-weight: bold;
+           border-radius: 8px;
+        }
+
+       .btn-primary{
+           background-color: #0284c7;
+           color: white;
+        }
+        
+    </style>
+</head>
+<body>
+       <!-- header -->
+       <div class="navbar">
+          <div class="logo">Dev<b>App</b></div>
+          <span class="status-badge">Live Status</span>
+       </div>
+
+         <main class="main-container">
+
+          <!-- section 1 ada 3 grid-->
+        <section class="stats-grid">
+
+        <!-- div pertama untuk user -->
+         <div class="stat-card">
+           <span class="label">Total Users</span>
+           <h2>12,450</h2>
+           <span class="trend up">+15% minggu ini</span>
+         </div>
+
+          <!-- div kedua untuk projek -->
+         <div class="stat-card">
+           <span class="label">Active Project</span>
+           <h2>84</h2>
+           <span class="trend neutral">Stabil</span>
+         </div>
+
+         <!-- div ketiga untuk revenue -->
+         <div class="stat-card">
+            <span class="label">Revenue</span>
+            <h2>$4,200</h2>
+            <span class="trend up">+8% Minggu ini</span>
+         </div>
+         </section>
+          <!-- section 2 ada 2 grid -->
+         <section class="pricing-flex">
+
+          <!-- div buat yg gratis -->
+          <div class="harga">
+            <span class="tag">Starter</span>
+            <h3>Gratis</h3>
+            <p class="price">$0 <span>/ bulan</span></p>
+
+            <ul class="features">
+                <li>1 project</li>
+                <li>Basic Analytics</li>
+                <li>Community Support</li>
+            </ul>
+
+            <button class="btn">Pilih Starter</button>
+        </div>
+
+        <!-- div buat yg pro -->
+        <div class="harga popular">
+            <span class="tag badge-pop">Populer</span>
+            <h3>Pro Developer</h3>
+            <p class="price">$29 <span>/ bulan</span></p>
+
+            <ul class="features">
+                <li>Unlimited Projects</li>
+                <li>Advanced Analytics</li>
+                <li>24/7 VIP Support</li>
+            </ul>
+
+            <button class="btn btn-primary">Pilih Pro</button>
+         </div>
+        </section>
+        </main>
+
+</body>
+</html>
